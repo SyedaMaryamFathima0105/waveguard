@@ -1,0 +1,14 @@
+{
+  "name": "waveguard-kgf-root",
+  "private": true,
+  "version": "1.0.0",
+  "description": "WaveGuard KGF: 3D Urban Flood Intelligence & Situational Awareness Platform",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "start": "npm --prefix frontend run dev",
+    "backend": ".\\.venv\\Scripts\\python.exe -m uvicorn --app-dir backend app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "fullstack": "powershell -ExecutionPolicy Bypass -File ./scripts/run_dev.ps1"
+  }
+}
